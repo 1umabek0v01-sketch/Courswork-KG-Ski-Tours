@@ -1,0 +1,127 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Бронирование — KG Ski Tours</title>
+  <link rel="stylesheet" href="css/style.css" />
+</head>
+<body>
+  <div class="topbar">
+    <div class="container topbar-content">
+      <div>Бронирование туров</div>
+      <div>Оформите заявку онлайн</div>
+    </div>
+  </div>
+
+  <header class="header">
+    <div class="container navbar navbar-content">
+      <a href="index.html" class="logo">KG Ski<span>.</span></a>
+      <div class="menu-toggle" id="menuToggle">☰</div>
+      <nav class="nav-menu" id="navMenu">
+        <a href="index.html">Главная</a>
+        <a href="tours.html">Туры</a>
+        <a href="resorts.html">Горнолыжные базы</a>
+        <a href="about.html">О нас</a>
+        <a href="contacts.html">Контакты</a>
+        <a href="booking.html" class="active btn">Бронирование</a>
+      </nav>
+    </div>
+  </header>
+
+  <section class="hero-small">
+    <div class="container">
+      <h1>Бронирование</h1>
+      <p>Заполните форму, выберите тур и отправьте заявку.</p>
+    </div>
+  </section>
+
+  <section class="section">
+    <div class="container">
+      <div class="form-box">
+        <form id="bookingForm">
+          <div class="grid grid-2">
+            <div class="form-group">
+              <label for="name">Имя *</label>
+              <input type="text" id="name" placeholder="Введите имя" />
+              <span class="error-text" id="nameError"></span>
+            </div>
+
+            <div class="form-group">
+              <label for="phone">Телефон *</label>
+              <input type="text" id="phone" placeholder="+996 ..." />
+              <span class="error-text" id="phoneError"></span>
+            </div>
+
+            <div class="form-group">
+              <label for="email">Email</label>
+              <input type="email" id="email" placeholder="example@mail.com" />
+              <span class="error-text" id="emailError"></span>
+            </div>
+
+            <div class="form-group">
+              <label for="tourId">Тур *</label>
+              <select id="tourId"></select>
+              <span class="error-text" id="tourError"></span>
+            </div>
+
+            <div class="form-group">
+              <label for="people">Количество человек</label>
+              <select id="people">
+                <option value="1">1 человек</option>
+                <option value="2">2 человека</option>
+                <option value="3">3 человека</option>
+                <option value="4">4 человека</option>
+                <option value="5">5 человек</option>
+              </select>
+            </div>
+          </div>
+
+          <div class="form-group">
+            <label for="comment">Комментарий</label>
+            <textarea id="comment" placeholder="Укажите пожелания, даты, вопросы"></textarea>
+          </div>
+
+          <button type="submit" class="btn">Отправить заявку</button>
+        </form>
+
+        <div id="formResult"></div>
+      </div>
+    </div>
+  </section>
+
+  <footer class="footer">
+    <div class="container footer-content">
+      <div>
+        <h3>KG Ski Tours</h3>
+        <p>Учебная платформа бронирования туров.</p>
+      </div>
+      <div>
+        <h3>Контакты</h3>
+        <p>+996 700 12 34 56</p>
+        <p>info@skitours.kg</p>
+      </div>
+    </div>
+  </footer>
+
+  <div class="chat-toggle" id="chatToggle">💬</div>
+  <div class="chat-widget" id="chatWidget">
+    <div class="chat-header">
+      <h4>AI-помощник</h4>
+      <span class="chat-close" id="chatClose">×</span>
+    </div>
+    <div class="chat-body" id="chatBody">
+      <div class="message bot">Я могу подсказать, как выбрать тур и оформить бронирование.</div>
+    </div>
+    <div class="chat-input-area">
+      <input type="text" id="chatInput" placeholder="Введите вопрос..." />
+      <button class="btn" id="chatSend">➤</button>
+    </div>
+  </div>
+
+  <script src="js/main.js"></script>
+  <script src="js/tours.js"></script>
+  <script src="js/booking.js"></script>
+  <script src="js/chatbot.js"></script>
+</body>
+</html>

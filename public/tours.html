@@ -1,0 +1,115 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Туры — KG Ski Tours</title>
+  <link rel="stylesheet" href="css/style.css" />
+</head>
+<body>
+  <div class="topbar">
+    <div class="container topbar-content">
+      <div>Зимние туры по Кыргызстану</div>
+      <div>Тел: +996 700 12 34 56</div>
+    </div>
+  </div>
+
+  <header class="header">
+    <div class="container navbar navbar-content">
+      <a href="index.html" class="logo">KG Ski<span>.</span></a>
+      <div class="menu-toggle" id="menuToggle">☰</div>
+      <nav class="nav-menu" id="navMenu">
+        <a href="index.html">Главная</a>
+        <a href="tours.html" class="active">Туры</a>
+        <a href="resorts.html">Горнолыжные базы</a>
+        <a href="about.html">О нас</a>
+        <a href="contacts.html">Контакты</a>
+        <a href="booking.html" class="btn">Бронирование</a>
+      </nav>
+    </div>
+  </header>
+
+  <section class="hero-small">
+    <div class="container">
+      <h1>Туры</h1>
+      <p>Выберите направление, подходящую цену и отправьте заявку на бронирование.</p>
+    </div>
+  </section>
+
+  <section class="section">
+    <div class="container">
+      <div class="grid grid-2">
+        <div class="filter-box">
+          <h3>Фильтр туров</h3>
+          <div class="form-group">
+            <label for="resortFilter">Горнолыжная база</label>
+            <select id="resortFilter">
+              <option value="">Все базы</option>
+              <option value="Каракол">Каракол</option>
+              <option value="Чункурчак">Чункурчак</option>
+              <option value="Кашка-Суу">Кашка-Суу</option>
+              <option value="Орловка">Орловка</option>
+              <option value="ЗИЛ">ЗИЛ</option>
+            </select>
+          </div>
+
+          <div class="form-group">
+            <label for="priceFilter">Максимальная цена</label>
+            <select id="priceFilter">
+              <option value="">Без ограничения</option>
+              <option value="3000">До 3000 сом</option>
+              <option value="7000">До 7000 сом</option>
+              <option value="13000">До 13000 сом</option>
+            </select>
+          </div>
+        </div>
+
+        <div class="info-box">
+          <h3>О разделе</h3>
+          <p>
+            Здесь загружаются туры с сервера через API. Пользователь может
+            отфильтровать их по базе и цене, а затем перейти к бронированию.
+          </p>
+        </div>
+      </div>
+
+      <div class="section" style="padding-bottom: 0;">
+        <div class="grid grid-3" id="toursContainer"></div>
+      </div>
+    </div>
+  </section>
+
+  <footer class="footer">
+    <div class="container footer-content">
+      <div>
+        <h3>KG Ski Tours</h3>
+        <p>Учебная web-платформа.</p>
+      </div>
+      <div>
+        <h3>Контакты</h3>
+        <p>г. Бишкек</p>
+        <p>+996 700 12 34 56</p>
+      </div>
+    </div>
+  </footer>
+
+  <div class="chat-toggle" id="chatToggle">💬</div>
+  <div class="chat-widget" id="chatWidget">
+    <div class="chat-header">
+      <h4>AI-помощник</h4>
+      <span class="chat-close" id="chatClose">×</span>
+    </div>
+    <div class="chat-body" id="chatBody">
+      <div class="message bot">Спросите меня, какие есть туры или сколько они стоят.</div>
+    </div>
+    <div class="chat-input-area">
+      <input type="text" id="chatInput" placeholder="Введите вопрос..." />
+      <button class="btn" id="chatSend">➤</button>
+    </div>
+  </div>
+
+  <script src="js/main.js"></script>
+  <script src="js/tours.js"></script>
+  <script src="js/chatbot.js"></script>
+</body>
+</html>

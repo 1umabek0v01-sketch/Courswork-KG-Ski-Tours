@@ -1,0 +1,145 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>KG Ski Tours — Внутренний туризм Кыргызстана</title>
+  <link rel="stylesheet" href="css/style.css" />
+</head>
+<body>
+  <div class="topbar">
+    <div class="container topbar-content">
+      <div>Внутренний туризм Кыргызстана</div>
+      <div>Тел: +996 700 12 34 56 | Email: info@skitours.kg</div>
+    </div>
+  </div>
+
+  <header class="header">
+    <div class="container navbar navbar-content">
+      <a href="index.html" class="logo">KG Ski<span>.</span></a>
+      <div class="menu-toggle" id="menuToggle">☰</div>
+      <nav class="nav-menu" id="navMenu">
+        <a href="index.html" class="active">Главная</a>
+        <a href="tours.html">Туры</a>
+        <a href="resorts.html">Горнолыжные базы</a>
+        <a href="about.html">О нас</a>
+        <a href="contacts.html">Контакты</a>
+        <a href="booking.html" class="btn">Бронирование</a>
+      </nav>
+    </div>
+  </header>
+
+  <section class="hero">
+    <div class="container hero-content">
+      <h1>Зимние туры и горнолыжные базы Кыргызстана</h1>
+      <p>
+        Удобная web-платформа для выбора и бронирования туров на популярные горнолыжные базы:
+        Каракол, Чункурчак, Кашка-Суу, Орловка, ЗИЛ и другие.
+      </p>
+      <a href="tours.html" class="btn btn-accent">Смотреть туры</a>
+    </div>
+  </section>
+
+  <section class="section">
+    <div class="container">
+      <h2 class="section-title">Популярные направления</h2>
+      <p class="section-text">
+        В проекте представлены актуальные по смыслу туры для зимнего отдыха и активного туризма.
+      </p>
+
+      <div class="grid grid-3">
+        <div class="card">
+          <img src="images/karakol.jpg" alt="Каракол">
+          <div class="card-body">
+            <h3>Каракол</h3>
+            <p>Один из самых известных зимних курортов Кыргызстана с живописными видами и удобными трассами.</p>
+          </div>
+        </div>
+
+        <div class="card">
+          <img src="images/chunkurchak.jpg" alt="Чункурчак">
+          <div class="card-body">
+            <h3>Чункурчак</h3>
+            <p>База недалеко от Бишкека, удобна для однодневных туров и коротких поездок.</p>
+          </div>
+        </div>
+
+        <div class="card">
+          <img src="images/orlovka.jpg" alt="Орловка">
+          <div class="card-body">
+            <h3>Орловка</h3>
+            <p>Подходит для отдыха на выходных и сочетает катание с красивой зимней природой.</p>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section class="section features">
+    <div class="container">
+      <h2 class="section-title">Преимущества платформы</h2>
+      <div class="grid grid-3">
+        <div class="feature-box">
+          <h3>Удобный выбор туров</h3>
+          <p>Пользователь может посмотреть описание тура, цену, длительность и сразу перейти к бронированию.</p>
+        </div>
+        <div class="feature-box">
+          <h3>Простой backend</h3>
+          <p>На сервере реализованы API для получения туров и отправки заявок на бронирование.</p>
+        </div>
+        <div class="feature-box">
+          <h3>AI-помощник</h3>
+          <p>На сайте работает учебный чат-бот, который подсказывает туры, цены и процесс бронирования.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section class="section">
+    <div class="container">
+      <h2 class="section-title">Бронирование онлайн</h2>
+      <p class="section-text">
+        Для оформления поездки достаточно открыть страницу бронирования, выбрать тур и отправить заявку.
+      </p>
+      <a href="booking.html" class="btn">Перейти к бронированию</a>
+    </div>
+  </section>
+
+  <footer class="footer">
+    <div class="container footer-content">
+      <div>
+        <h3>KG Ski Tours</h3>
+        <p>Учебная web-платформа внутреннего туризма Кыргызстана.</p>
+      </div>
+      <div>
+        <h3>Разделы</h3>
+        <p><a href="tours.html">Туры</a></p>
+        <p><a href="resorts.html">Горнолыжные базы</a></p>
+      </div>
+      <div>
+        <h3>Контакты</h3>
+        <p>г. Бишкек</p>
+        <p>+996 700 12 34 56</p>
+      </div>
+    </div>
+  </footer>
+
+  <div class="chat-toggle" id="chatToggle">💬</div>
+  <div class="chat-widget" id="chatWidget">
+    <div class="chat-header">
+      <h4>AI-помощник</h4>
+      <span class="chat-close" id="chatClose">×</span>
+    </div>
+    <div class="chat-body" id="chatBody">
+      <div class="message bot">Здравствуйте. Я помогу подобрать зимний тур по Кыргызстану.</div>
+    </div>
+    <div class="chat-input-area">
+      <input type="text" id="chatInput" placeholder="Введите вопрос..." />
+      <button class="btn" id="chatSend">➤</button>
+    </div>
+  </div>
+
+  <script src="js/main.js"></script>
+  <script src="js/chatbot.js"></script>
+</body>
+</html>

@@ -1,0 +1,117 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Горнолыжные базы — KG Ski Tours</title>
+  <link rel="stylesheet" href="css/style.css" />
+</head>
+<body>
+  <div class="topbar">
+    <div class="container topbar-content">
+      <div>Горнолыжные базы Кыргызстана</div>
+      <div>Зимний отдых и туры</div>
+    </div>
+  </div>
+
+  <header class="header">
+    <div class="container navbar navbar-content">
+      <a href="index.html" class="logo">KG Ski<span>.</span></a>
+      <div class="menu-toggle" id="menuToggle">☰</div>
+      <nav class="nav-menu" id="navMenu">
+        <a href="index.html">Главная</a>
+        <a href="tours.html">Туры</a>
+        <a href="resorts.html" class="active">Горнолыжные базы</a>
+        <a href="about.html">О нас</a>
+        <a href="contacts.html">Контакты</a>
+        <a href="booking.html" class="btn">Бронирование</a>
+      </nav>
+    </div>
+  </header>
+
+  <section class="hero-small">
+    <div class="container">
+      <h1>Горнолыжные базы</h1>
+      <p>Краткая информация о популярных зимних направлениях в Кыргызстане.</p>
+    </div>
+  </section>
+
+  <section class="section">
+    <div class="container">
+      <div class="grid grid-2">
+        <div class="card">
+          <img src="images/karakol.jpg" alt="Каракол">
+          <div class="card-body">
+            <h3>Каракол</h3>
+            <p>Один из самых известных горнолыжных курортов страны. Подходит для длительных зимних туров.</p>
+          </div>
+        </div>
+
+        <div class="card">
+          <img src="images/chunkurchak.jpg" alt="Чункурчак">
+          <div class="card-body">
+            <h3>Чункурчак</h3>
+            <p>Популярная база рядом с Бишкеком. Часто выбирается для однодневных выездов.</p>
+          </div>
+        </div>
+
+        <div class="card">
+          <img src="images/kashka-suu.jpg" alt="Кашка-Суу">
+          <div class="card-body">
+            <h3>Кашка-Суу</h3>
+            <p>База для активного зимнего отдыха с удобным расположением относительно столицы.</p>
+          </div>
+        </div>
+
+        <div class="card">
+          <img src="images/orlovka.jpg" alt="Орловка">
+          <div class="card-body">
+            <h3>Орловка</h3>
+            <p>Подходит для коротких туров и отдыха на выходных, особенно зимой.</p>
+          </div>
+        </div>
+
+        <div class="card">
+          <img src="images/zil.jpg" alt="ЗИЛ">
+          <div class="card-body">
+            <h3>ЗИЛ</h3>
+            <p>Один из вариантов для доступного однодневного выезда на природу и катание.</p>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <footer class="footer">
+    <div class="container footer-content">
+      <div>
+        <h3>KG Ski Tours</h3>
+        <p>Горнолыжные базы Кыргызстана в одном проекте.</p>
+      </div>
+      <div>
+        <h3>Контакты</h3>
+        <p>г. Бишкек</p>
+        <p>+996 700 12 34 56</p>
+      </div>
+    </div>
+  </footer>
+
+  <div class="chat-toggle" id="chatToggle">💬</div>
+  <div class="chat-widget" id="chatWidget">
+    <div class="chat-header">
+      <h4>AI-помощник</h4>
+      <span class="chat-close" id="chatClose">×</span>
+    </div>
+    <div class="chat-body" id="chatBody">
+      <div class="message bot">Могу подсказать по базам: Каракол, Чункурчак, Кашка-Суу, Орловка, ЗИЛ.</div>
+    </div>
+    <div class="chat-input-area">
+      <input type="text" id="chatInput" placeholder="Введите вопрос..." />
+      <button class="btn" id="chatSend">➤</button>
+    </div>
+  </div>
+
+  <script src="js/main.js"></script>
+  <script src="js/chatbot.js"></script>
+</body>
+</html>
